@@ -33,16 +33,13 @@ a {
 }
 
 .nav-container {
-  max-width: 1200px; /* Constrains the logo and links inside your main 1200px column */
-  width: 100%;
-  margin: 0 auto;    /* Centers this container perfectly on the screen */
+  max-width: 1200px; 
+  margin: 0 auto;   
   
-  display: flex;     /* Flexbox handles inner logo and link horizontal layout spacing */
+  display: flex; 
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  
-  /* The line is applied here so it sits perfectly inside the 1200px column boundary */
   border-bottom: 1px solid #dac5fc; 
 }
 .logo {
